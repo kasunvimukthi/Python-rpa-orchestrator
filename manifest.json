@@ -1,6 +1,6 @@
 {
-  "latest_version": "22.54.0",
-  "download_url": "https://github.com/kasunvimukthi/Python-rpa-orchestrator/releases/download/v22.54.0/IHELM_Orchestrator_Server_22.54.0.exe",
-  "sha256": "8a2f7ad1a97e5cfb38b608fdcf9a651161160231d20225c0cf0b07fa2502726c",
-  "signature": "Vt+herUt5/FLA2plVgkL0XQGQ5+F7RUCCDotC9+mMht2s+zNGO5TCBMTawONknQTtOfSglLfsLm6zQ9lw+QqCQ=="
+  "latest_version": "22.55.0",
+  "download_url": "https://github.com/kasunvimukthi/Python-rpa-orchestrator/releases/download/v22.55.0/IHELM_Orchestrator_Server_22.55.0.exe",
+  "sha256": "37e461fc6aad0ad33a2f96c578c2baec538f41dd7affc78b500d62ec18a0d0e5",
+  "signature": "etWlNsfTX9uVOd0/QApk5ZrMBniuZ/BjZOwLgnP8fi66ytfj62e8HumNMIlxf3N1KLytIK/gMr/rsIlcWZrBBA=="
 }
